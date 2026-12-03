@@ -2,6 +2,8 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [3.0.21](https://github.com/brickhouse-tech/sort-object/compare/v3.0.20...v3.0.21) (2026-12-03)
+
 ## [3.0.20](https://github.com/brickhouse-tech/sort-object/compare/v3.0.19...v3.0.20) (2026-12-01)
 
 ## [3.0.19](https://github.com/brickhouse-tech/sort-object/compare/v3.0.18...v3.0.19) (2026-11-08)
