@@ -11,8 +11,12 @@ updates:
       interval: "daily"
     groups:
       all-dependencies:
+        applies-to: version-updates
         patterns:
           - "*"      
+      security:
+        applies-to: security-updates
+        patterns: ["*"]
     commit-message:
       prefix: fix
       prefix-development: chore
